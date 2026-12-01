@@ -1,0 +1,8 @@
+﻿Database,Search type,Date,String,Results
+PubMed,Primary,2026-11-30,"(""Mendelian randomization""[tiab] OR ""Mendelian randomisation""[tiab]) AND (""immune cell""[tiab] OR ""immune cells""[tiab] OR immunophenotype*[tiab] OR leukocyte*[tiab] OR lymphocyte*[tiab] OR ""regulatory T""[tiab] OR ""B cell""[tiab]) AND (periodontitis[MeSH Terms] OR periodontitis[tiab])",24
+PubMed,Appraisal,2026-11-30,"(""Mendelian randomization""[tiab]) AND (""systematic review""[tiab] OR ""meta-analysis""[tiab] OR reproducibility[tiab]) AND (periodontitis[tiab] OR oral[tiab])",74
+Scopus,Primary,2026-11-30,"TITLE-ABS-KEY((""Mendelian randomi*"") AND (""immune cell*"" OR immunophenotyp*) AND (periodontit*))",39
+Scopus,Appraisal,2026-11-30,"TITLE-ABS-KEY((""Mendelian randomi*"") AND (""systematic review"" OR reproducibility) AND (periodontit* OR oral))",149
+CNKI,Primary,2026-11-30,孟德尔随机化 AND 免疫细胞 AND 牙周炎,10
+Wanfang,Primary,2026-11-30,孟德尔随机化 AND 免疫细胞 AND 牙周炎,12
+medRxiv,Appraisal,2026-11-30,"""Mendelian randomization"" periodontitis",0
