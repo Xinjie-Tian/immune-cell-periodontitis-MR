@@ -1,0 +1,13 @@
+# Raw GWAS / NHANES inputs — never commit (about 6 GB total)
+*.gz
+*.dat
+*.XPT
+*.xpt
+
+# Local R / OS / editor noise
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+*~
