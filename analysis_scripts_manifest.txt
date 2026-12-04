@@ -1,8 +1,0 @@
-记录 05_run_mr_primary.R
-记录 06_run_mr_caries.R
-记录 12_coloc_top.R
-记录 13_replication.R
-记录 14_merge_screen.R
-记录 15_figures.R
-记录 16_verify_reproducible.R
-记录 17_cd64_check.R
