@@ -1,0 +1,8 @@
+﻿Stage,Number,Source
+Records identified,85,PubMed 24 + Scopus 39 + CNKI 10 + Wanfang 12
+Duplicates removed,33,DOI/PMID/title matching
+Unique records,52,After deduplication
+Excluded at title/abstract,23,Not MR or not periodontitis
+Full-text assessed,29,-
+Excluded at full text,22,3 boundary + 19 not eligible
+Studies included,7,Final

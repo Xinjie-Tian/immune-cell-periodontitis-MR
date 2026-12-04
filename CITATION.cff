@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or these tables, please cite the associated manuscript, OSF registration and Zenodo archive."
+title: "Reproducibility package for: Systematic review and independent re-analysis of Mendelian randomization studies of immune cell traits and periodontitis"
+version: 1.2
+date-released: 2026-12-04
+license: CC0-1.0
+authors:
+  - family-names: Tian
+    given-names: Xinjie
+    orcid: "https://orcid.org/0000-0002-1104-6042"
+identifiers:
+  - type: doi
+    value: 10.17605/OSF.IO/EY9JU
+    description: "OSF retrospective registration"
+  - type: doi
+    value: 10.5281/zenodo.24712236
+    description: "Zenodo concept DOI for the reproducibility archive"
+keywords:
+  - Mendelian randomization
+  - periodontitis
+  - immune cells
+  - systematic review
+  - reproducibility
+  - colocalisation

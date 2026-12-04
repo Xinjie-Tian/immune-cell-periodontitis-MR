@@ -1,0 +1,9 @@
+Study,Year,Journal / source,Exposure GWAS,Outcome GWAS,Cases/Controls,IV threshold,FDR method,Colocalisation,Replication
+Jia J,2026,Chin J Conserv Dent,731 immune phenotypes,IEU periodontitis,1740/347186,1e-5,None,No,No
+Chen C,2025,Hebei Med Univ (master thesis),731 immune phenotypes,FinnGen,3837/242518,1e-6,Not in abstract,No,No
+Bi J,2024,Medicine,731 immune phenotypes,IEU periodontitis (ebi-a-GCST90018897),1740/347186,1e-5,FDR<0.15,No,No
+Chen Y,2024,BMC Oral Health,731 immune phenotypes,FinnGen R9 K11_PERIODON_CHRON,4434/259234,1e-5,Lost after FDR,No,No
+Bai Y,2024,Front Genet,Immune cell phenotypes,Periodontal disease GWAS,3046/195395,1e-5,None,No,No
+Ye X,2024,eLife,Circulating immune cells,GLIDE periodontitis; FinnGen replication,12251/22845 (GLIDE); replication 4434/259234,NR,Bonferroni,Yes,Yes
+Song L,2024,Chin J Stomatol,731 immune + 91 inflammatory proteins,CKD + periodontitis,NR (MR component),5e-8,None,No,No
+Present study,2026,This study,731 immune + 52 metabolites,FinnGen R13,153769/346417,5e-8,BH-FDR,Yes; not supported,Yes; 0/16 replicated

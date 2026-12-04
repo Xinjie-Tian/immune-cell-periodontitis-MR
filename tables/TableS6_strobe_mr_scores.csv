@@ -1,0 +1,22 @@
+Item,Checklist item,A01 Bi 2024,A02 Chen 2024,A03 Ye 2024,A04 Bai 2024,A05 Jia 2026,A06 Chen C 2025,A07 Song 2024,Mean
+1,1 Title/abstract identifies MR design,2,2,2,2,2,2,1,1.86
+2,2 Introduction: background and exposure/outcome definitions,2,2,2,2,2,2,2,2
+3,"3 Study design: one- or two-sample, direction, bidirectional",1,2,2,1,1,2,1,1.43
+4,4 Core assumptions: three instrumental-variable assumptions stated,1,1,2,1,1,2,0,1.14
+5,"5 Data sources: GWAS, sample size, ancestry, sample overlap",2,2,2,1,1,2,1,1.57
+6,6 Exposure definition and measurement,2,2,2,2,2,2,2,2
+7,"7 Outcome definition, case/control counts and source",2,2,2,2,2,2,2,2
+8,"8 Instrument selection: P threshold, clumping r2/kb, LD panel",2,2,1,2,1,2,1,1.57
+9,"9 Instrument strength: F or R2, weak-instrument handling",2,1,1,2,2,2,1,1.57
+10,"10 Statistical methods: primary, sensitivity, software/version",2,2,2,1,1,2,1,1.57
+11,"11 Multiple testing: correction, method, threshold",1,2,2,0,0,1,0,0.86
+12,"12 Harmonisation: allele alignment, palindromic SNPs",0,1,1,1,1,1,0,0.71
+13,13 Descriptive results: IV count and variance explained per exposure,1,1,1,1,1,1,1,1
+14,"14 Main results: estimates with 95% CI, multiple methods",2,2,2,2,2,2,2,2
+15,"15 Sensitivity: Q, Egger intercept, leave-one-out, MR-PRESSO",1,2,2,2,2,2,1,1.71
+16,16 Additional analyses: bidirectional/subgroup/MVMR/alternative outcome,1,2,2,1,2,2,0,1.43
+17,17 Key results summarised,2,2,2,2,2,2,2,2
+18,18 Limitations discussed,1,1,2,1,2,1,0,1.14
+19,19 Interpretation versus literature and clinical relevance,2,2,2,2,2,2,2,2
+20,"20 Other: funding, data availability, conflicts of interest",0,2,2,2,2,0,2,1.43
+,TOTAL (max 40),29,35,36,30,31,34,22,31
