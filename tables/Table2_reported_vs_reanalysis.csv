@@ -1,10 +1,10 @@
-Phenotype (exposure GWAS),Published OR (95% CI),Published P,Present OR (95% CI),Present P,Present FDR,Status
-FSC-A on B cell (GCST90001968),1.08 (1.02-1.14),0.009,-,-,-,No instrument
-IgD- CD27- B cell Absolute Count (GCST90001401),0.95 (0.91-0.99),0.019,-,-,-,No instrument
-CD39+ activated CD4 regulatory T cell (GCST90001491),0.96 (0.94-0.99),0.004,0.999 (0.987-1.012),0.884,0.974,Attenuated
-CD39+ resting CD4 regulatory T cell (GCST90001485),0.95 (0.92-0.98),0.001,1.003 (0.993-1.012),0.621,0.925,Attenuated
-CD39 on CD39+ secreting CD4 regulatory T cell (GCST90002031),0.96 (0.93-0.99),0.007,0.998 (0.988-1.009),0.781,0.974,Attenuated
-CD39 on CD39+ CD4+ T cell (GCST90002032),0.96 (0.94-0.99),0.003,0.998 (0.988-1.008),0.719,0.962,Attenuated
-CD25++ CD45RA- CD4 not regulatory T cell (GCST90001511),1.07 (1.00-1.13),0.039,0.999 (0.977-1.021),0.907,0.974,Attenuated
-CD45 on CD33+ HLA DR+ CD14dim (GCST90002043),1.02 (1.00-1.04),0.033,-,-,-,No instrument
-CD11c on myeloid Dendritic Cell (GCST90002087),1.09 (1.02-1.15),0.008,0.987 (0.963-1.011),0.280,0.873,Attenuated
+﻿Phenotype (exposure GWAS),Published OR (95% CI),Published P,Present OR (95% CI),Present P,Present FDR,Status,Evidence source
+FSC-A on B cell (GCST90001968),1.08 (1.02-1.14),0.009,-,-,-,No instrument,无工具变量（原始结果表无此暴露）；已报告列来自 Jia J 2026 原文摘要
+IgD- CD27- B cell Absolute Count (GCST90001401),0.95 (0.91-0.99),0.019,-,-,-,No instrument,无工具变量（原始结果表无此暴露）；已报告列来自 Jia J 2026 原文摘要
+CD39+ activated CD4 regulatory T cell (GCST90001491),0.96 (0.94-0.99),0.004,0.999 (0.987-1.012),0.884,0.974,Attenuated,"已报告列：Jia J 2026 原文摘要；Present 列：本人复刻原始结果表 Table2_MR_IVW_all.csv（nSNP=6, ID=GCST90001491）"
+CD39+ resting CD4 regulatory T cell (GCST90001485),0.95 (0.92-0.98),0.001,1.003 (0.993-1.012),0.621,0.925,Attenuated,"已报告列：Jia J 2026 原文摘要；Present 列：本人复刻原始结果表 Table2_MR_IVW_all.csv（nSNP=12, ID=GCST90001485）"
+CD39 on CD39+ secreting CD4 regulatory T cell (GCST90002031),0.96 (0.93-0.99),0.007,0.998 (0.988-1.009),0.781,0.974,Attenuated,"已报告列：Jia J 2026 原文摘要；Present 列：本人复刻原始结果表 Table2_MR_IVW_all.csv（nSNP=6, ID=GCST90002031）"
+CD39 on CD39+ CD4+ T cell (GCST90002032),0.96 (0.94-0.99),0.003,0.998 (0.988-1.008),0.719,0.962,Attenuated,"已报告列：Jia J 2026 原文摘要；Present 列：本人复刻原始结果表 Table2_MR_IVW_all.csv（nSNP=5, ID=GCST90002032）"
+CD25++ CD45RA- CD4 not regulatory T cell (GCST90001511),1.07 (1.00-1.13),0.039,0.999 (0.977-1.021),0.907,0.974,Attenuated,"已报告列：Jia J 2026 原文摘要；Present 列：本人复刻原始结果表 Table2_MR_IVW_all.csv（nSNP=3, ID=GCST90001511）"
+CD45 on CD33+ HLA DR+ CD14dim (GCST90002043),1.02 (1.00-1.04),0.033,-,-,-,No instrument,无工具变量（原始结果表无此暴露）；已报告列来自 Jia J 2026 原文摘要
+CD11c on myeloid Dendritic Cell (GCST90002087),1.09 (1.02-1.15),0.008,0.987 (0.963-1.011),0.280,0.873,Attenuated,"已报告列：Jia J 2026 原文摘要；Present 列：本人复刻原始结果表 Table2_MR_IVW_all.csv（nSNP=5, ID=GCST90002087）"

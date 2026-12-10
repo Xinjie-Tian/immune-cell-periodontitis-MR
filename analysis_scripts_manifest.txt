@@ -1,4 +1,4 @@
-Script-to-output map (manuscript v3.2)
+Script-to-output map (package v1.3, 2026-12-09)
 
 01_finngen_check.R               FinnGen endpoint availability checks
 02_gcst_to_mr.R                  Conversion of GCST90480844 to TwoSampleMR format
@@ -17,3 +17,5 @@ Script-to-output map (manuscript v3.2)
 23_heterogeneity_loo.R           Table14_heterogeneity_Q.csv; Table15_leaveoneout.csv
 23b_loo_figure.R                 Leave-one-out figure data
 20_verify_mvp_conversion.R       MVP file conversion checks
+24_coloc_sensitivity_p12.R       Table_coloc_sensitivity_p12.csv; Table_coloc_sensitivity_summary.csv
+25_figures_v1.3.R                Figure2_PRISMA_v4.tiff (v1.3 PRISMA figure)
