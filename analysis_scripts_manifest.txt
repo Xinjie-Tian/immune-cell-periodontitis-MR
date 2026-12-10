@@ -1,0 +1,21 @@
+Script-to-output map (package v1.3, 2026-12-09)
+
+01_finngen_check.R               FinnGen endpoint availability checks
+02_gcst_to_mr.R                  Conversion of GCST90480844 to TwoSampleMR format
+04_fetch_immune_ivs.R            Immune-cell instrument retrieval
+05_run_mr_primary.R              Table2_MR_IVW_all.csv; Table2b_all_methods.csv
+06_run_mr_caries.R               Table2_MR_caries_IVW.csv; Table4_caries_nominal_full.csv
+11_prerun_B.R                    Table_metabolite_mr.csv; Table_metabolite_mr_401_700.csv
+14_merge_screen.R                Table_SYSTEMATIC_screen.csv
+12_coloc_top.R                   TableS4_colocalisation_source.csv
+13_replication.R                 Table7_replication.csv
+17_cd64_check.R                  Table8_monocyte_comparison.csv
+18b_threshold_sensitivity.R      Table10_threshold_sensitivity.csv
+19_independent_recheck.R         Table11_independent_recheck.csv
+21_sensitivity_weak_iv.R         Table12_weak_iv_sensitivity.csv
+22_outcome_definition_check.R    Table13_outcome_definition.csv
+23_heterogeneity_loo.R           Table14_heterogeneity_Q.csv; Table15_leaveoneout.csv
+23b_loo_figure.R                 Leave-one-out figure data
+20_verify_mvp_conversion.R       MVP file conversion checks
+24_coloc_sensitivity_p12.R       Table_coloc_sensitivity_p12.csv; Table_coloc_sensitivity_summary.csv
+25_figures_v1.3.R                Figure2_PRISMA_v4.tiff (v1.3 PRISMA figure)

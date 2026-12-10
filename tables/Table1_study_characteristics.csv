@@ -1,0 +1,10 @@
+﻿Study,Year,Journal / source,Exposure GWAS,Outcome GWAS,Cases/Controls,IV threshold,FDR method,Colocalisation,Replication,Source of data
+Jia J,2026,Chin J Conserv Dent,731 immune phenotypes,IEU periodontitis,1740/347186,1e-5,None,No,No,今日万方宽版导出 + 全文（INC-01）
+Chen C,2025,Hebei Med Univ (master thesis),731 immune phenotypes,FinnGen,3837/242518,1e-6,BH-FDR; 16 phenotypes passed FDR,No,No,今日导出 + 全文（INC-02）
+Bi J,2024,Medicine,731 immune phenotypes,IEU periodontitis (ebi-a-GCST90018897),1740/347186,1e-5,FDR<0.15,No,No,今日 PubMed/Scopus/WoS 导出 + 全文（INC-03）
+Chen Y,2024,BMC Oral Health,731 immune phenotypes,FinnGen R9 K11_PERIODON_CHRON,4434/259234,1e-5,No after FDR,No,No,今日三库导出 + 全文（INC-04）
+Bai Y,2024,Front Genet,731 immune phenotypes (GCST90001391-GCST90002121),OpenGWAS periodontal disease,3046/195395,1e-5,None,No,No,今日导出 + 全文（INC-05；面板ID已补）
+Ye X,2024,eLife (2023 online; 2024 issue),Circulating immune cells,GLIDE periodontitis; FinnGen replication,12251/22845 (GLIDE); 4434/259234 (FinnGen),NR,Bonferroni,Yes,Yes,今日三库导出 + 全文（INC-06）
+Song L,2024,Chin J Stomatol,731 immune phenotypes + 91 inflammatory proteins,CKD + periodontitis,NR (MR component),NR,None,No,No,今日万方宽版/CNKI 导出 + 全文（INC-07；双结局边界）
+Zhu G,2025,J Periodontol,731 immune phenotypes (n=3757),GLIDE periodontitis; FinnGen R10 replication,12289/22326 (GLIDE); 33798/378383 (FinnGen R10),5e-8/5e-7/1e-6/5e-6,None passed Bonferroni,Partial,No,用户提供全文，今日核对（INC-08；脚注面板ID已更正）
+Present study,2026,This study,731 immune phenotypes,FinnGen R13,153769/346417,5e-8,BH-FDR,Yes; 9 signals across 3 analyses (immune-to-caries 5; immune-to-gingivitis 2; metabolite-to-INCLAVO 2); PP.H4 max 0.0765 for periodontitis-related signals; 2 HLA-class-II caries signals 0.807/0.864 reported as regional,Yes; 0/16 replicated,本研究重分析；不随纳入研究数变化

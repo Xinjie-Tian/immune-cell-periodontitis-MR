@@ -1,0 +1,54 @@
+﻿Database,Search type,Date,String,Results
+PubMed,wide (final),2026-12-08,"(""Mendelian randomization""[Title/Abstract] OR ""Mendelian randomisation""[Title/Abstract]
+ OR ""Mendelian randomization analysis""[MeSH Terms] OR ""instrumental variable""[Title/Abstract]
+ OR ""instrumental variables""[Title/Abstract] OR ""two-sample MR""[Title/Abstract]
+ OR ""two sample MR""[Title/Abstract] OR ""genetically predicted""[Title/Abstract])
+AND
+(periodontitis[Title/Abstract] OR periodontitis[MeSH Terms]
+ OR ""periodontal disease""[Title/Abstract] OR ""periodontal diseases""[Title/Abstract]
+ OR ""chronic periodontitis""[Title/Abstract] OR ""periodontal attachment loss""[Title/Abstract]
+ OR ""periodontal pocket""[Title/Abstract] OR ""alveolar bone loss""[Title/Abstract])
+AND
+(""immune cell""[Title/Abstract] OR ""immune cells""[Title/Abstract]
+ OR ""circulating immune cells""[Title/Abstract] OR ""immune cell phenotype""[Title/Abstract]
+ OR ""immune cell phenotypes""[Title/Abstract] OR ""immune cell traits""[Title/Abstract]
+ OR immunophenotype*[Title/Abstract] OR ""731""[Title/Abstract]
+ OR leukocyte*[Title/Abstract] OR lymphocyte*[Title/Abstract] OR monocyte*[Title/Abstract]
+ OR ""T cell""[Title/Abstract] OR ""T cells""[Title/Abstract] OR ""B cell""[Title/Abstract]
+ OR ""B cells""[Title/Abstract] OR ""natural killer""[Title/Abstract] OR ""NK cell""[Title/Abstract]
+ OR ""dendritic cell""[Title/Abstract] OR ""dendritic cells""[Title/Abstract]
+ OR neutrophil*[Title/Abstract] OR Treg*[Title/Abstract]
+ OR ""CD4""[Title/Abstract] OR ""CD8""[Title/Abstract] OR ""CD39""[Title/Abstract]
+ OR ""CD28""[Title/Abstract] OR ""HLA DR""[Title/Abstract])",94
+PubMed,narrow (core set),2026-12-08,"(""Mendelian randomization""[Title/Abstract] OR ""Mendelian randomisation""[Title/Abstract])
+AND periodontitis[Title/Abstract]
+AND (""immune cell""[Title/Abstract] OR ""immune cells""[Title/Abstract]
+     OR immunophenotype*[Title/Abstract] OR ""731""[Title/Abstract]
+     OR ""immune cell phenotypes""[Title/Abstract] OR ""immune cell traits""[Title/Abstract])",
+PubMed,reverse-direction (core set),2026-12-08,"periodontitis[Title/Abstract]
+AND (""immune cell""[Title/Abstract] OR immunophenotype*[Title/Abstract] OR ""731""[Title/Abstract])
+AND (""Mendelian randomization""[Title/Abstract] OR ""Mendelian randomisation""[Title/Abstract])
+AND (bidirectional[Title/Abstract] OR ""reverse""[Title/Abstract] OR ""two-sample""[Title/Abstract])",
+Scopus,primary,2026-12-08,"TITLE-ABS-KEY(
+  (""Mendelian randomi*"" OR ""instrumental variable*"" OR ""two-sample MR""
+   OR ""genetically predicted"" OR ""summary-data-based"")
+  AND
+  (periodontitis OR ""periodontal disease*"" OR ""chronic periodontitis""
+   OR ""periodontal attachment loss"" OR ""alveolar bone loss"")
+  AND
+  (""immune cell*"" OR immunophenotyp* OR leukocyte* OR lymphocyte* OR monocyte*
+   OR ""T cell*"" OR ""B cell*"" OR ""natural killer"" OR ""NK cell*""
+   OR ""dendritic cell*"" OR neutrophil* OR Treg* OR ""731""
+   OR ""CD4"" OR ""CD8"" OR ""CD39"" OR ""CD28"" OR ""HLA DR"")
+)",103
+Web of Science Core Collection,primary,2026-12-08,"TS=(""Mendelian randomi*"" OR ""instrumental variable*"")
+AND TS=(periodontitis OR ""periodontal disease*"" OR ""chronic periodontitis"")
+AND TS=(""immune cell*"" OR immunophenotyp* OR leukocyte* OR lymphocyte* OR monocyte*
+        OR ""T cell*"" OR ""B cell*"" OR ""dendritic cell*"" OR neutrophil* OR ""731"")",75
+CNKI,standard (superseded by wide),2026-12-08,"SU=('牙周炎'+'慢性牙周炎'+'牙周病') AND SU=('免疫细胞'+'免疫表型'+'731')
+AND SU=('孟德尔随机化'+'工具变量'+'因果推断')",154
+CNKI,wide (final),2026-12-08,"SU=('牙周炎'+'牙周病') AND SU=('免疫细胞'+'免疫表型'+'淋巴细胞'+'单核细胞'+'T细胞'
++'B细胞'+'树突状细胞'+'中性粒细胞'+'731') AND SU=('孟德尔随机化'+'工具变量'+'因果推断'+'遗传预测')",332
+CNKI dissertation subset,thesis,2026-12-08,SU=('牙周炎'+'牙周病') AND SU=('免疫细胞'+'免疫表型'+'731') AND SU=('孟德尔随机化'+'工具变量'),
+Wanfang,standard + wide,2026-12-08,"主题:(牙周炎 OR 慢性牙周炎 OR 牙周病) AND 主题:(免疫细胞 OR 免疫表型 OR 731)
+AND 主题:(孟德尔随机化 OR 工具变量 OR 因果推断)",26
