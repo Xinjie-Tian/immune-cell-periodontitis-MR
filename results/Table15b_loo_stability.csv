@@ -1,6 +1,0 @@
-exposure,n_snp,min_b,max_b,crosses_null
-CD39+ resting CD4 regulatory T cell %CD4 regulatory T cell,13,-0.0108743042859884,0.0059084814029776,TRUE
-CD39+ activated CD4 regulatory T cell %CD4 regulatory T cell,7,-0.0232948238333138,0.00265920060682549,TRUE
-CD39+ secreting CD4 regulatory T cell %CD4 regulatory T cell,8,-0.0196298817990909,0.00249092879900745,TRUE
-CD64 on CD14+ CD16- monocyte,9,-0.0084907390555268,0.0012390466621574,TRUE
-CD64 on monocyte,9,-0.00931780678240119,0.00154439570873665,TRUE
