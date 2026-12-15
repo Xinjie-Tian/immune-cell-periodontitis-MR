@@ -1,0 +1,8 @@
+﻿Phase,Stage,Number,Source
+Identification,Records identified,391,Databases 354 + citation tracking 37
+Identification,Duplicates removed,89,DOI/PMID/title matching
+Screening,Unique records screened,302,391 - 89
+Screening,Excluded at title/abstract or document type,294,250 + 39 + 5
+Screening,Full-text assessed,8,all remaining records
+Screening,Excluded at full text,0,none
+Included,Studies included,8,final

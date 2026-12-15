@@ -1,0 +1,30 @@
+Notes to Supplementary Tables S1 and S5
+
+Table S1 (search strings).
+Search strings for the Chinese-language databases (CNKI and Wanfang) are reported in
+Chinese exactly as executed, because these databases are queried in Chinese and a
+translation would not reproduce the search. Search strings for PubMed, Scopus and Web of
+Science are reported in English as executed.
+
+Each search string was run twice: an initial run restricted to publications from 2023 to
+2027, and a final run without any date restriction. "Results" reports the number of
+records returned by the final, date-unrestricted run. The earlier date-restricted runs
+are superseded by these and are not added to them, because each string was counted once
+only. Two further batches are listed for completeness but are marked "not counted": the
+earlier CNKI standard search, whose records are all contained in the final CNKI
+full-text run, and the CNKI topic search, whose four records were all also retrieved by
+the full-text run. The final row gives the total across the search strings that are
+counted, and this total (354) is the number of database records carried into
+deduplication.
+
+In the "Search type" column, "no year limit" indicates that the run had no date
+restriction and "broad" indicates the expanded variant of the strategy.
+
+Table S5 (excluded studies).
+Journal names and article titles of Chinese-language records are given in the original
+language, because the bibliographic record itself is the object of record and a
+translation would not be retrievable. All other fields - exclusion reason, screening
+stage and record source - are reported in English. The "Source" column names the
+database or method through which the record was retrieved (CNKI, Wanfang, PubMed,
+Scopus, Web of Science, or citation tracking), together with any search restriction
+applied.

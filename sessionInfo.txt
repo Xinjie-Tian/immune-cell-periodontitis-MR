@@ -1,0 +1,16 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+R version: R version 4.6.2 (2026-10-29 ucrt) 
+Platform: x86_64-w64-mingw32 
+data.table : 1.18.6.1 
+TwoSampleMR : 0.7.14 
+ieugwasr : 1.2.1 
+coloc : 5.2.3 
+survey : 4.5 
+haven : 2.5.5 
+ggplot2 : 4.0.4 
+digest : 0.6.39 
+Run date: 2026-11-30 16:04:13 CST 
